@@ -4,6 +4,8 @@ Rules for anyone (human or AI) working on Natendo Email Archiver.
 
 **This file is the single source of truth for project rules.** Read it before doing any work. Every rule, requirement and standing decision lives here and nowhere else (not in chat memory, notes or other docs). To add or change a rule, edit this file.
 
+**Private rules** that must not be in a public repo live in `CLAUDE.local.md` in the root of the maintainer's local checkout. It is git-ignored and never committed; Claude Code loads it automatically next to this file. Its rules carry the same weight as this file. A session that can't see it (for example a cloud session) should read it from the maintainer's computer before work that could touch private details, and must never copy its contents into the repo. Rules that are safe to publish go here, not there.
+
 ## Goal
 
 Build an original, open-source, modern email archive app inspired by the concept of MailStore Home, with best-in-class search and indexing as the main differentiator. MailStore's archiving is good; its search is not. When scope has to be traded off, search quality wins.
